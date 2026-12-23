@@ -17,7 +17,7 @@ const client = new ZaikanClient({
 
 // 1. 先询价（免鉴权、不扣点）
 const quote = await client.estimate({
-  model_id: "video/v41",
+  model_id: "video/v02",
   resolution: "720p",
   duration_sec: 4,
   aspect_ratio: "16:9",

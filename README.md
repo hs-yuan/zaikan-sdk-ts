@@ -19,7 +19,7 @@ const client = new ZaikanClient({
 
 // 1. Check price before running (public & free)
 const quote = await client.estimate({
-  model_id: "video/v41",
+  model_id: "video/v02",
   resolution: "720p",
   duration_sec: 4,
   aspect_ratio: "16:9",
@@ -28,7 +28,7 @@ console.log("Estimated credits:", quote.credits);
 
 // 2. Compare multiple video models at once
 const batch = await client.estimateBatch([
-  { model_id: "video/v41", resolution: "720p", duration_sec: 15 },
+  { model_id: "video/v02", resolution: "720p", duration_sec: 15 },
   { model_id: "video/v01", resolution: "720p", duration_sec: 15 },
 ]);
 console.log(batch.prices);
